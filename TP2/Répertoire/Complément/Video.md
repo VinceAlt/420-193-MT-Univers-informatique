@@ -1,0 +1,7 @@
+[Vidéo](https://www.youtube.com/watch?v=UnW3YPkSWFE)
+
+Wild Code School. (Année, Jour Mois). Développeur Full Stack : métier, parcours, journée type et compétences ⭐️ [Vidéo]. YouTube. https://www.youtube.com/watch?v=UnW3YPkSWFE
+
+![Youtube](/TP2/Répertoire/Images/youtube.png)
+
+La vidéo décrit le travail que Amélie fait (développeuse Full Stack), comment devenir un développeur web et le chemin qu'elle a pris, à quoi ressemble ses journées (ses missions au quotidien(implémenter les nouvelles fonctionallités et participer aux tâches support)), avec quels métiers elle travaille tous les jours (les développeurs, le designer et les équipes produits), les compétences nécessaire pour son emploi (les soft skills ( capacité à travailler en équipe, communiquer avec les autres et la capacité à recevoir du feedback) et les hard skills (maitriser des frameworks, des langages de programmation et les outils qu'ils utilisent au quotidien)), ce qu'elle aime de son métier (la variété de ses journées et de ses projets et l'apprentisage continu), à quoi ressemble une journée type (la journée se défini au fil que les tâches arrivent et développer ses tâches), les outils utilisés (éditeur de code, outil de versioning (comme GitHub) et outil pour le suivi des projets (comme linear)) et les bibliothèques JavaScript qu'elle utilise au quotidien (React et Node.js), les possibilités d'évolution et ses conseils.
