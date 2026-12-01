@@ -30,19 +30,19 @@
 
 ## réponses aux questions
 1. Beaucoup d'ordinateurs chez Uniboard
-2. Tous les types d'emplois sauf les opérateurs de chargeuses (employés de bureau, commis de bureau, magasiniers, ressources humaines, planificateurs de maintenance). Travaille très souvent avec les electro techniciens.
+2. Tous les types d'emplois sauf les opérateurs de chargeuses (employés de bureau, commis de bureau, magasiniers, ressources humaines, planificateurs de maintenance). Travaille très souvent avec les electros techniciens.
 3. Très varié. Résoudre les billets à travers le système de billets d'Uniboard. Gestion des utilisateurs. Remplacer de l'équipement. Supporte la réseautique. Recherche de solutions alternatives aux problèmes. Installation de nouveaux équipements. Documentation.
 4. Déménagements de bureau. Gérer des pannes de réseautique.
 5. DEC en Technique de l'informatique, même si ce n'est pas le chemin que Guillaume à pris.
-6. Entreprises avec suffisament d'ordinateurs pour avoir besoin de quelqu'un sur place.
-7. Travail dans des bureaux avec un atelier et un local de stockage, directement dans l'usine. Travaille huit heures par jours cinq jours par semaine. Horaire de jour seulement, parfois de garde au cas de problèmes. 
-8. Grosse cyber attaque il y a 4 ans. Ransomware. À encrypté les serveurs. Commencer par trouver le problème, l'expérience aide a supposé les possibilités. Si hors de portée, informer les supérieurs.
-9. Guillaume garde son calme lors de problème, et fait ce qu'il peut faire pour régler celui-ci si cela fait parti de ses fonctions. Impossible d'aller plus vite que le temps nécessaire.
-10. Guillaume séparre son emploi de sa vie privé. Il ne pense pas à ce qui se passe dans l'usine lorsqu'il est chez lui.
+6. Entreprises avec suffisamment d'ordinateurs pour avoir besoin de quelqu'un sur place.
+7. Travail dans des bureaux avec un atelier et un local de stockage, directement dans l'usine. Travaille huit heures par jour cinq jours par semaine. Horaire de jour seulement, parfois de garde au cas de problèmes. 
+8. Grosse cyberattaque il y a quatre ans. Ransomware. A encrypté les serveurs. Commencer par trouver le problème, l'expérience aide à supposer les possibilités. Si hors de portée, informer les supérieurs.
+9. Guillaume garde son calme lors de problème, et fait ce qu'il peut faire pour régler celui-ci si cela fait partie de ses fonctions. Impossible d'aller plus vite que le temps nécessaire.
+10. Guillaume sépare son emploi de sa vie privée. Il ne pense pas à ce qui se passe dans l'usine lorsqu'il est chez lui.
 11. L'intelligence artificielle est un outil. Guillaume s'en sert comme un Google 2.0. Plus facile de trouver de l'information. L'intelligence artificielle n'a pas toujours raison.
-12. Pas énormément de possibilités d'avancement chez Uniboard à Sayabec. emploi syndiqué, donc les postes sont bien défini et les possibilités d'avancements sont peu nombreuse. Guillaume à quand même plus d'accès dans son emploi qu'il avait au départ.
-13. De ne pas pouvoir toujours controler sur quoi il va travailler. 
-14. Guillaume aime beaucoup le support au utilisateurs, Il aime son travail en général, il aime beaucoup les projets et la variété de son emploi.
-15. Environ 100 000 dollars par années, les salaires par heures peuvent aller jusqu'a 40 dollars par heure.
-16. Se dire que lorsqu'on fini notre cours et qu'on se dirige vers le marché du travail, il en reste encore beaucoup à apprendre. Ne pas se décourager.
-17. Savoir rester calme. Ne pas espérer être capable de régler tout les problèmes. Savoir séparer la vie personelle du travail.
+12. Pas énormément de possibilités d'avancement chez Uniboard à Sayabec. Emploi syndiqué, donc les postes sont bien définis et les possibilités d'avancements sont peu nombreuses. Guillaume à quand même plus d'accès dans son emploi qu'il avait au départ.
+13. De ne pas pouvoir toujours contrôler sur quoi il va travailler. 
+14. Guillaume aime beaucoup le support aux utilisateurs. Il aime son travail en général, il aime beaucoup les projets et la variété de son emploi.
+15. Environ 100 000 dollars par année, les salaires par heure peuvent aller jusqu'a 40 dollars par heure.
+16. Se dire que lorsqu'on finit notre cours et qu'on se dirige vers le marché du travail, il en reste encore beaucoup à apprendre. Ne pas se décourager.
+17. Savoir rester calme. Ne pas espérer être capable de régler tous les problèmes. Savoir séparer la vie personnelle du travail.
